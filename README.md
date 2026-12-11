@@ -48,6 +48,9 @@ The pipeline for **UAS-based crop yield prediction** follows a structured workfl
 ```
 
 
+## 📜 License
+This project is licensed under the GNU General Public License v3.0; see [LICENSE](LICENSE). The copyright notice (Mississippi State University) and the contact for relicensing inquiries are in [Script/Readme.md](Script/Readme.md).
+
 ## 🤝 Contributing
 We welcome contributions! Feel free to submit pull requests or open issues.
 
