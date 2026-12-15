@@ -43,6 +43,9 @@ The pipeline for **UAS-based crop yield prediction** follows a structured workfl
   author={Yadav, Suraj A and Zhang, Xin and Wijewardane, Nuwan K and Feldman, Max and Qin, Ruijun and Huang, Yanbo and Samiappan, Sathishkumar and Young, Wyatt and Tapia, Francisco G},
   journal={IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
   year={2025},
+  volume={18},
+  pages={6096--6115},
+  doi={10.1109/JSTARS.2025.3539217},
   publisher={IEEE}
 }
 ```
