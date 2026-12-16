@@ -13,7 +13,7 @@ The pipeline for **UAS-based crop yield prediction** follows a structured workfl
 - 📈 **Feature extraction** using PLSR for robust prediction   
 - 📊 **Time-series crop yield prediction** using deep learning   
 - 🔄 **Growth stage-based yield modeling** (T1-T5)  
-- 🖥️ **Python-based implementation** with geopandas, rasterio, sklearn, TensorFlow & SciPy
+- 🖥️ **Python-based implementation** with geopandas, rasterio, scikit-image, scikit-learn & TensorFlow
 
 ## 📂 Dataset & Preprocessing  
 - Data collected using **UAS multispectral imaging**  
